@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.active{
+    display: block;
+    color: white;
+    position: absolute;
+    top:-0.6rem;
+    right: 0.5rem;
+}
